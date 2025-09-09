@@ -12,20 +12,20 @@
 <body>
     <h1>Student info Manager</h1>
     <form action="">
-        <label for="">Enter Student Name: </label>
-        <input type="text">
+        <label for="student">Enter Student Name: </label>
+        <input name="student" id="student" type="text">
 
-        <label for="">Enter Student Name: </label>
-        <input type="text">
+        <label for="subject">Enter Your Favorite Subject: </label>
+        <input name="subject" id="subject" type="text">
 
         <div>
             <input onclick="saveInfo()" class="btn" type="button" value="Save Student">
-            <input class="btn" type="button" value="Show Student Info">
+            <input onclick="showInfo()" class="btn" type="button" value="Show Student Info">
         </div>
     </form>
     <h2>Output:</h2>
 
-    <span id="save"></span>
+    <span id="output"></span>
 </body>
 
 </html>
